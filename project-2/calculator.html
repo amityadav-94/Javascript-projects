@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <p class="steps ">
+
+    </p>
+    <p>
+      <button onclick="
+        updateCalculation('1');
+      "
+      class="number-btn">1</button>
+
+      <button onclick="
+        updateCalculation('2');
+    
+      "  class="number-btn">2</button>
+
+      <button onclick="
+        updateCalculation('3');
+    
+      "  class="number-btn">3</button>
+
+      <button onclick="
+        updateCalculation(' + ');
+         
+      "  class="number-btn">+</button>
+    </p>
+
+    <p>
+      <button onclick="
+        updateCalculation('4');
+      
+      "  class="number-btn">4</button>
+
+      <button onclick="
+        updateCalculation('5');
+      
+      "  class="number-btn">5</button>
+
+      <button onclick="
+        updateCalculation('6');
+      
+      "  class="number-btn">6</button>
+
+      <button onclick="
+        updateCalculation(' - ');
+         
+      "  class="number-btn">-</button>
+    </p>
+
+    <p>
+      <button onclick="
+        updateCalculation('7');
+      
+      "  class="number-btn">7</button>
+
+      <button onclick="
+        updateCalculation('8');
+      
+      "  class="number-btn">8</button>
+
+      <button onclick="
+        updateCalculation('9');
+      
+      "  class="number-btn">9</button>
+
+      <button onclick="
+        updateCalculation(' * ');
+         
+      "  class="number-btn">*</button>
+    </p>
+
+    <p>
+      <button onclick="
+        updateCalculation('0');
+      
+      "  class="number-btn">0</button>
+
+      <button onclick="
+        updateCalculation('.');
+         
+      "  class="number-btn">.</button>
+
+      <button onclick="
+         displayCalculation(calculation);
+         calculateResult();
+      "  class="Equal">=</button>
+
+      <button onclick="
+        updateCalculation(' / ');
+      "  class="number-btn">/</button>
+    </p>
+
+    <p>
+      <button onclick="
+        calculation = '';
+        displayCalculation(calculation);
+       
+      "  class="clear">AC</button>
+       <button class=" toggle-btn"
+       onclick="toggleHistory();">Hide History</button>
+    </p>
+    <div class="history-section">
+      <div class="history-list"></div>
+      <button onclick="clearHistory();">Clear history</button>
+        
+    </div>
+
+    <script src="script.js">
+      
+    </script>
+  </body>
+</html> 
