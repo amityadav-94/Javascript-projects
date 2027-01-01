@@ -1,0 +1,36 @@
+ .move-button{
+        background:transparent;
+        border-radius:60px;
+       border: 3px solid white;
+        
+        width:120px;
+        height:120px;
+        margin-right:10px;
+        cursor:pointer;
+        
+      }
+      body{
+        background-color: rgb(50, 47, 47);
+      }
+      .game-name{
+        font-size:50px;
+        color:white;
+        font-weight:bold;
+        margin-top:50px;
+
+      }
+     .move-icon{
+        width:80px;
+        background:transparent;
+        background-color: rgb(50, 47, 47);
+        border-radius:100px;
+        height:40px;
+       
+      }
+      .result{
+        font-size:25px;
+        font-weight:bold;
+
+
+      }
+      
